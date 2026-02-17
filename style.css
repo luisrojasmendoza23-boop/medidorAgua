@@ -1,0 +1,89 @@
+:root {
+    --border-color: #144fc6;
+    --fill-color: #6ab3f8;
+}
+
+body {
+    background-color: #3494e4; 
+    color: #fff;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.contenedor {
+    text-align: center;
+    width: 350px;
+    padding: 20px;
+}
+
+.cubo-largo {
+    background-color: #fff;
+    border: 3px solid var(--border-color);
+    color: var(--border-color);
+    border-radius: 0 0 40px 40px;
+    height: 330px;
+    width: 150px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+.restante {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex: 1;
+    transition: 0.3s ease;
+}
+
+.restante span {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.porcentage {
+    background-color: var(--fill-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 30px;
+    height: 0;
+    transition: 0.3s ease;
+}
+
+.cubos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.cubo-small {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid var(--border-color);
+    color: var(--border-color);
+    border-radius: 0 0 10px 10px;
+    height: 80px;
+    width: 50px;
+    cursor: pointer;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.cubo-small.full {
+    background-color: var(--fill-color);
+    color: #fff;
+}
